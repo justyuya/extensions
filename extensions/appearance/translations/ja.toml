@@ -1,0 +1,61 @@
+# Settings and rows
+appearance = "外観"
+customize_your_ipod = "見た目をカスタマイズ"
+theme = "テーマ"
+menu_covers = "Menu Covers"
+now_playing_cover = "Now Playing Cover"
+theme_default = "Theme Default"
+sunset_to_sunrise = "日の入りから日の出まで"
+classic = "クラシック"
+set_a_time_zone = "タイムゾーンを設定"
+# 64 is THEMES in theme_picker.c
+showing_themes = "64 shown, more on the iPod"
+
+[dark_mode]
+label = "ダークモード"
+always_dark = "ダーク"
+always_light = "ライト"
+theme_only_dark = "Theme only supports dark mode"
+theme_only_light = "Theme only supports light mode"
+
+[accent]
+label = "アクセントカラー"
+blue = "ブルー"
+teal = "ティール"
+green = "グリーン"
+yellow = "イエロー"
+orange = "オレンジ"
+red = "レッド"
+pink = "ピンク"
+purple = "パープル"
+graphite = "グラファイト"
+
+# Menu Covers and Now Playing Cover
+[covers]
+use_theme_default = "テーマのデフォルトを使用"
+in_main_and_music = "Covers in Main and Music"
+icons_in_main_and_music = "Icons in Main and Music"
+offer = "Menu covers come back when the music library loads. Reloading now stops playback and returns to the main menu. Later reloads once the iPod rests on the main menu for a minute with nothing playing."
+offer_theme = "This theme shows menu covers. They come back when the music library loads. Reloading now stops playback and returns to the main menu. Later reloads once the iPod rests on the main menu for a minute with nothing playing."
+
+[np_cover]
+tilted = "Tilted"
+flat = "フラット"
+tilted_with_reflection = "Tilted With Reflection"
+flat_cover = "フラットカバー"
+
+# Problems a pane or the Theme list shows
+[problem]
+not_enough_memory = "Not enough memory"
+restore_artwork = "Could not restore artwork"
+change_accent = "Could not change accent"
+apply_theme = "Could not apply theme"
+load_theme = "Could not load theme"
+artwork_held = "Artwork held by another extension"
+theme_unavailable = "Theme unavailable"
+load_dark_artwork = "Could not load dark artwork"
+load_classic = "Could not load Classic"
+
+["@manifest"]
+name = "外観"
+description = "ダークモード、アクセントカラー、画面の配色やアートワークを変更するテーマを設定できます。"
