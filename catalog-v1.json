@@ -212,7 +212,7 @@
       "id": "battery-percentage",
       "name": "Battery Percentage",
       "description": "Show the battery percentage in the status bar with an optional icon and % symbol.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "author": "RepriseOS contributors",
       "license": "GPL-3.0-only",
       "repository": "https://github.com/RepriseOS/extensions",
@@ -225,14 +225,14 @@
       "tag_prefix": "battery-percentage/v",
       "details": "Shows the battery percentage in the status bar. Hide the battery icon, the % symbol or both in Settings. The text follows Light Mode, Dark Mode and custom themes.",
       "release": {
-        "tag": "battery-percentage/v0.1.0",
-        "url": "https://github.com/RepriseOS/repriseos-extensions/releases/tag/battery-percentage%2Fv0.1.0",
-        "commit": "2ab0f913666cf7b158ae1a66a9f1db90956d161c",
-        "published_at": "2026-12-14T17:42:08Z"
+        "tag": "battery-percentage/v0.1.1",
+        "url": "https://github.com/RepriseOS/repriseos-extensions/releases/tag/battery-percentage%2Fv0.1.1",
+        "commit": "4fb58923fc7a0771f7ed752980f1add5304b06a5",
+        "published_at": "2026-12-14T19:01:34Z"
       },
       "package": {
-        "url": "assets/battery-percentage/d91bc080cb107f364f5803bd95870360dcfcdf23d31236615b16488a58805954/battery-percentage.rvx",
-        "sha256": "d91bc080cb107f364f5803bd95870360dcfcdf23d31236615b16488a58805954",
+        "url": "assets/battery-percentage/8becddccc76bf2d26b0b069751a83d3916310857ea5cec0704cc1db964a4bb92/battery-percentage.rvx",
+        "sha256": "8becddccc76bf2d26b0b069751a83d3916310857ea5cec0704cc1db964a4bb92",
         "size": 8208
       },
       "stability": "beta",
@@ -243,7 +243,40 @@
         "width": 78,
         "height": 121
       },
-      "screenshots": [],
+      "screenshots": [
+        {
+          "url": "assets/battery-percentage/15210eefe356cd52ee2a96fef36ed1ae9e7b4f91d1fb150fc84f3cfcf6ca916b/appearance.png",
+          "sha256": "15210eefe356cd52ee2a96fef36ed1ae9e7b4f91d1fb150fc84f3cfcf6ca916b",
+          "size": 30352,
+          "width": 320,
+          "height": 240,
+          "alt": "Battery Display selected in the Appearance menu, with 20% beside the charging icon."
+        },
+        {
+          "url": "assets/battery-percentage/02bf843adfec52ebd94c5a7b04ba19c2ad964970abd0eb583d932781af70c89c/settings.png",
+          "sha256": "02bf843adfec52ebd94c5a7b04ba19c2ad964970abd0eb583d932781af70c89c",
+          "size": 8371,
+          "width": 320,
+          "height": 240,
+          "alt": "Battery Display with Show Battery Icon and Show % Symbol both on."
+        },
+        {
+          "url": "assets/battery-percentage/26e9cbe0741eea8038ddad9f663e150b73ffe6bcf60e4f836de8980a4af1dee8/percentage.png",
+          "sha256": "26e9cbe0741eea8038ddad9f663e150b73ffe6bcf60e4f836de8980a4af1dee8",
+          "size": 8002,
+          "width": 320,
+          "height": 240,
+          "alt": "The status bar shows 20% with the battery icon hidden."
+        },
+        {
+          "url": "assets/battery-percentage/3326397be34bb4084732de127c7263c7c1bb2a782141e31ee29c9574d7008a0f/sync.png",
+          "sha256": "3326397be34bb4084732de127c7263c7c1bb2a782141e31ee29c9574d7008a0f",
+          "size": 36404,
+          "width": 320,
+          "height": 240,
+          "alt": "The iPod shows 67% beside the battery icon while synchronizing."
+        }
+      ],
       "min_repriseos": "0.5.4"
     },
     {
@@ -1014,7 +1047,7 @@
       "id": "folder-sync",
       "name": "Folder Sync",
       "description": "Import music, TV episodes and playlists.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "author": "RepriseOS contributors",
       "license": "GPL-3.0-only",
       "repository": "https://github.com/RepriseOS/repriseos-extensions",
@@ -1025,17 +1058,17 @@
       "repo": "RepriseOS/repriseos-extensions",
       "source_path": "extensions/folder-sync",
       "tag_prefix": "folder-sync/v",
-      "details": "On a FAT32 iPod, put songs in /Music, TV episodes in /TV Shows and M3U playlists in /Playlists. Eject your iPod or choose Settings > Folder Sync to import them. Requires firmware that supports playback outside iPod_Control. For additional formats, update the Codec library and enable the matching format extensions. Back up your library before testing.",
+      "details": "On a FAT32 or HFS+ iPod, put songs in /Music, TV episodes in /TV Shows and M3U playlists in /Playlists. Eject your iPod or choose Settings > Folder Sync to import them. Requires firmware that supports playback outside iPod_Control. For additional formats, update the Codec library and enable the matching format extensions. Back up your library before testing.",
       "release": {
-        "tag": "folder-sync/v0.1.0",
-        "url": "https://github.com/RepriseOS/repriseos-extensions/releases/tag/folder-sync%2Fv0.1.0",
-        "commit": "2ab0f913666cf7b158ae1a66a9f1db90956d161c",
-        "published_at": "2026-12-14T17:41:36Z"
+        "tag": "folder-sync/v0.1.1",
+        "url": "https://github.com/RepriseOS/repriseos-extensions/releases/tag/folder-sync%2Fv0.1.1",
+        "commit": "e2387965671f7d7303f2d5deca940c1b13ca29fc",
+        "published_at": "2026-12-14T19:15:06Z"
       },
       "package": {
-        "url": "assets/folder-sync/c5e97e449d1a50d68d4eb5bbca58cb449f5b0d4fe81157b4c721f453291f615d/folder-sync.rvx",
-        "sha256": "c5e97e449d1a50d68d4eb5bbca58cb449f5b0d4fe81157b4c721f453291f615d",
-        "size": 73952
+        "url": "assets/folder-sync/f5155a07f18252f800b5f078cd02507cbc893d90da2fe2b1a7fc31f1f75f4bb7/folder-sync.rvx",
+        "sha256": "f5155a07f18252f800b5f078cd02507cbc893d90da2fe2b1a7fc31f1f75f4bb7",
+        "size": 74348
       },
       "stability": "alpha",
       "icon": {
