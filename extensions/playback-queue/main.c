@@ -4,9 +4,10 @@
  * and Up Next: pending items in Music, the Main menu and the
  * Now Playing context menu.
  *
- * The Play Last flag around Add to On-The-Go is adapted from RepriseOS
- * payload/queue_selection.c (11e5ba7, c997a51) by brilliant-alien and lgreitis.
- * Up Next is based on RepriseOS payload/up_next.c (e501359) by Alex Ball. */
+ * The Play Last flag around Add to On-The-Go is adapted from
+ * the core's payload/queue_selection.c (11e5ba7, c997a51) by
+ * brilliant-alien and lgreitis.
+ * Up Next is based on the core's payload/up_next.c (e501359) by Alex Ball. */
 
 #include "queue.h"
 #include "../file-info/service.h"
@@ -394,8 +395,8 @@ static const struct rv_menu_entry entries[] = {
 };
 
 static const struct rv_setting settings[] = {
-    RV_SETTING_BOOL(KEY_IN_MUSIC, RV_TEXT(up_next_in_music), 1),
-    RV_SETTING_BOOL(KEY_IN_MAIN, RV_TEXT(up_next_in_main_menu), 0),
+    RV_SETTING_BOOL(KEY_IN_MUSIC, 0, 1),
+    RV_SETTING_BOOL(KEY_IN_MAIN, 0, 0),
 };
 
 /* The old core's built-in Up Next row in its menu visibility record. */

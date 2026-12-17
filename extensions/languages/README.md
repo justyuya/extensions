@@ -2,6 +2,8 @@
 
 Adds rows to Settings > Language for languages Apple lacks, and for regional variants of Apple's languages. Each language is one file, `apple/<tag>.toml`.
 
+Various Artists shows in full under a compilation in Apple's languages. The Japanese text shows its 々.
+
 Choosing a row stores the language's base, one of Apple's languages, as Apple's language setting. Apple's date formats follow the base, with the file's month and day names. Apple's menus and screens show the file's strings. A string the file lacks shows in the base language, then in English. The core and every extension switch to their `<tag>.toml` files.
 
 | | |
@@ -61,5 +63,6 @@ Step 5 lists the core's and each extension's texts. Those are translated in `pay
 | Names are unique | Apple's 21 names included, at most 47 bytes |
 | Texts read the same conversions as English | `%d` and `%s` in the same order; date templates (`%b %-d %Y`) may reorder theirs |
 | Characters up to U+FFFF | Apple's Helvetica draws Latin, Greek and Cyrillic, including Vietnamese; Chinese, Japanese and Korean come from Apple's CJK fonts |
+| A script Apple's fonts lack is named | `script = "Hebr"`, its ISO 15924 code. The row shows while [Scripts](../scripts/) draws that script. A script Scripts lacks is added there, as [Adding a script](../scripts/README.md#adding-a-script) describes. |
 
-Apple's fonts draw no right-to-left or joined scripts. Text Apple builds in code, outside its string resources, stays in the base language.
+Text Apple builds in code, outside its string resources, stays in the base language.

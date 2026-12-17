@@ -1,0 +1,49 @@
+#!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-only
+"""Run the host tests of Scripts: bidirectional order, the outlines asset and
+the glyphs drawn from it."""
+
+import os
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+root = Path(__file__).resolve().parents[1]
+sdk = Path(sys.argv[1]).resolve()
+vendor = root / "vendor" / "SheenBidi"
+cc = [
+    os.environ.get("HOST_CC", "cc"),
+    "-std=c11",
+    "-g",
+    "-fsanitize=address,undefined",
+    "-I",
+    str(root),
+    "-I",
+    str(sdk),
+]
+bidi = [
+    "-DSB_CONFIG_UNITY",
+    "-I",
+    str(vendor / "Headers"),
+    str(vendor / "Source" / "SheenBidi.c"),
+    str(root / "bidi.c"),
+]
+tests = {
+    "test_marquee": [],
+    "test_bidi": [*bidi, str(root / "script_table.c")],
+    "test_rtl": bidi,
+    "test_outlines": [str(root / "script_table.c")],
+    "test_font_glyphs": [str(root / "script_table.c")],
+}
+with tempfile.TemporaryDirectory() as work:
+    for name, sources in tests.items():
+        executable = Path(work) / name
+        subprocess.run(
+            cc + sources + [str(root / "tests" / f"{name}.c"), "-o", str(executable)],
+            check=True,
+        )
+        arguments = []
+        if name in ("test_outlines", "test_font_glyphs"):
+            arguments.append(str(root / "glyphs" / "hebr.outlines"))
+        subprocess.run([str(executable), *arguments], check=True)

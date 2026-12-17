@@ -1,3 +1,8 @@
+[folder-sync]
+repo = "RepriseOS/repriseos-extensions"
+path = "extensions/folder-sync"
+tag_prefix = "folder-sync/v"
+
 [balance]
 repo = "RepriseOS/repriseos-extensions"
 path = "extensions/balance"
@@ -17,6 +22,11 @@ tag_prefix = "crossfeed/v"
 repo = "RepriseOS/repriseos-extensions"
 path = "extensions/appearance"
 tag_prefix = "appearance/v"
+
+[music-recap]
+repo = "RepriseOS/repriseos-extensions"
+path = "extensions/music-recap"
+tag_prefix = "music-recap/v"
 
 [night-shift]
 repo = "RepriseOS/repriseos-extensions"
@@ -158,6 +168,41 @@ tag_prefix = "languages/v"
 repo = "RepriseOS/repriseos-extensions"
 path = "extensions/battery-percentage"
 tag_prefix = "battery-percentage/v"
+
+[codec]
+repo = "RepriseOS/repriseos-extensions"
+path = "extensions/codec"
+tag_prefix = "codec/v"
+
+[flac]
+repo = "RepriseOS/repriseos-extensions"
+path = "extensions/flac"
+tag_prefix = "flac/v"
+
+[hires-wav]
+repo = "RepriseOS/repriseos-extensions"
+path = "extensions/hires-wav"
+tag_prefix = "hires-wav/v"
+
+[opus]
+repo = "RepriseOS/repriseos-extensions"
+path = "extensions/opus"
+tag_prefix = "opus/v"
+
+[vorbis]
+repo = "RepriseOS/repriseos-extensions"
+path = "extensions/vorbis"
+tag_prefix = "vorbis/v"
+
+[wavpack]
+repo = "RepriseOS/repriseos-extensions"
+path = "extensions/wavpack"
+tag_prefix = "wavpack/v"
+
+[scripts]
+repo = "RepriseOS/repriseos-extensions"
+path = "extensions/scripts"
+tag_prefix = "scripts/v"
 
 [lock-screen]
 repo = "DrRetroMod/lock-screen"
